@@ -1,0 +1,19 @@
+.li_style {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	flex-direction: column;
+	text-align: center;
+	width: 300px;
+	height: 300px;
+	border-radius: 20px;
+	margin-bottom: 10px;
+	padding: 10px;
+	font-size: 20px;
+	font-weight: 600;
+	background: rgb(144, 171, 139);
+}
+
+.find_todo {
+	color: green;
+}
